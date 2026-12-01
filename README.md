@@ -6,6 +6,8 @@ I built it to MC a friend's wedding and it made the night much easier, so here i
 
 **Try the demo:** https://adam1194.github.io/wedding-mc-app/
 
+**No coding needed.** Hand Claude your notes and the app file, and it sets the app up for you. See [The easy way](#the-easy-way-let-claude-set-it-up).
+
 <p align="center">
   <img src="docs/now.png" width="32%" alt="Now screen showing the couple's entrance script">
   <img src="docs/speeches.png" width="32%" alt="Speeches screen with speaker intros and timers">
@@ -26,7 +28,46 @@ I built it to MC a friend's wedding and it made the night much easier, so here i
 
 It works on an iPad in portrait or landscape, and on phones and laptops too.
 
-## Set it up for your wedding
+## The easy way: let Claude set it up
+
+You don't need to touch any code. Give Claude your notes and it fills in the app for you.
+
+1. **Download the app file.** Open [index.html](index.html) on GitHub and click the download button (Download raw file) at the top right of the file.
+2. **Gather what you have.** Your MC script or notes, the couple's run sheet or info pack, the speech order, the photo group list and the key contact numbers. Rough notes, PDFs, screenshots and Google Docs exports all work.
+3. **Open a new chat at [claude.ai](https://claude.ai)** and attach `index.html` plus everything you gathered.
+4. **Copy the prompt below and paste it in.**
+5. Answer any questions Claude asks. Then open the finished app on your iPad (see [Getting it onto your iPad](#getting-it-onto-your-ipad)).
+
+```text
+I'm the MC at a wedding. Attached is index.html, a single-file wedding MC app,
+along with my notes for the day. Please set the app up for this wedding.
+
+Rules:
+- Only change the block marked "YOUR WEDDING SETTINGS" near the top of the file.
+  Leave everything else in the file exactly as it is.
+- Replace all of the example content (Sam and Alex, Willow Creek Estate, the
+  example script, speakers, contacts and photo groups) with details from my notes.
+- Use my script wording as I wrote it. Fix obvious typos, but don't rewrite my
+  jokes or stories, and don't invent any names, stories or phone numbers.
+- Follow the script symbols explained in the comment at the top of the settings
+  block: ">" for lines I say, "!" for notes to myself, "#" for sub-headings,
+  "*" for checklist items and "^" for a bold label above names.
+- Put the whole day in "schedule", and add job: "<id>" to the rows that are mine.
+- Add flex: true to any job that starts on a cue rather than a set time, such as
+  the welcome straight after the entrance or the first dance.
+- Set storageKey to something unique to this wedding, such as the couple's names.
+- If anything important is missing or unclear (times, speaker order, name
+  pronunciations, who to tell when we run late), ask me before you finish.
+  Don't guess.
+
+When you're done, publish it as a private artifact so I can open it on my
+iPad, and also give me the complete updated index.html file. Then list
+anything you weren't sure about so I can check it.
+```
+
+Want to change something later? Stay in the same chat and ask, for example "move the cake cutting to 7:45" or "add my cousin to the travellers list".
+
+## Set it up yourself
 
 Everything is in one file, `index.html`. Near the top is a block marked **YOUR WEDDING SETTINGS**. That's the only part you need to change.
 
